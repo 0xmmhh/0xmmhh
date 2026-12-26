@@ -26,7 +26,9 @@ Stage changes, switch branches and merge in an animated terminal UI. See the exa
 
 I redesigned the local game experience in [Francisco B. Salgueiro’s chess toolkit](https://github.com/franciscoBSalgueiro/en-croissant). My fork switches from opening statistics to live Stockfish analysis as the game unfolds. It can also grade moves in the background for review after the game.
 
-`Rust` `TypeScript` `React` `Tauri` · [What changed](https://github.com/0xmmhh/en-croissant#whats-different-in-this-fork)
+[What changed](https://github.com/0xmmhh/en-croissant#whats-different-in-this-fork)
+
+<a href="https://github.com/0xmmhh/en-croissant"><img src="assets/en-croissant.png" alt="En Croissant showing live Stockfish analysis and suggested knight moves" width="860"/></a>
 
 ## Tech stack
 
